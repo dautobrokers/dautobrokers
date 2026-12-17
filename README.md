@@ -1,16 +1,41 @@
-## Hi there 👋
+# Dautobrokers — Construction Materials
 
-<!--
-**dautobrokers/dautobrokers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Dautobrokers is a construction materials brand focused on cement, concrete blocks, masonry products, and building supplies for residential and commercial projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to provide customers with practical construction material options that support efficient and responsible building projects.
+
+## Product Categories
+
+- Portland Cement
+- Concrete Blocks
+- Hollow Concrete Blocks
+- Solid Concrete Blocks
+- Masonry Materials
+- Construction Supplies
+
+## Our Mission
+
+To bring together construction material solutions focused on quality, functionality, reliability, and customer needs.
+
+## Our Values
+
+- Quality and attention to detail
+- Professionalism
+- Reliability
+- Transparency
+- Responsibility
+- Customer satisfaction
+
+## Website
+
+https://dautobrokers.github.io
+
+## About This Repository
+
+This repository contains the website project for Dautobrokers, developed to showcase its brand identity and construction material categories.
+
+---
+
+© 2026 Dautobrokers. All rights reserved.
